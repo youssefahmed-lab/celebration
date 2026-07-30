@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
+<title>Will You Celebrate? 🎓</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated gradient sky -->
+  <div class="sky"></div>
+
+  <!-- Starfield / particle background -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Fireworks canvas (only active on congrats screen) -->
+  <canvas id="fireworks-canvas"></canvas>
+
+  <!-- Floating hearts layer -->
+  <div id="hearts-container" aria-hidden="true"></div>
+
+  <!-- Confetti layer -->
+  <div id="confetti-container" aria-hidden="true"></div>
+
+  <!-- Balloons layer -->
+  <div id="balloons-container" aria-hidden="true"></div>
+
+  <!-- Sparkles layer -->
+  <div id="sparkles-container" aria-hidden="true"></div>
+
+  <!-- ============ LANDING / INVITATION SCREEN ============ -->
+  <main id="landing-screen" class="screen">
+    <div class="glass-card" id="glass-card">
+      <p class="eyebrow">Class of 2026 &middot; Convocation Countdown</p>
+      <h1 class="title">Let's Celebrate, SOU!</h1>
+
+      <div id="countdown" class="countdown" role="timer" aria-label="Countdown to graduation">
+        <div class="time-box">
+          <span class="time-value" id="days">00</span>
+          <span class="time-label">Days</span>
+        </div>
+        <div class="time-box">
+          <span class="time-value" id="hours">00</span>
+          <span class="time-label">Hours</span>
+        </div>
+        <div class="time-box">
+          <span class="time-value" id="minutes">00</span>
+          <span class="time-label">Minutes</span>
+        </div>
+        <div class="time-box">
+          <span class="time-value" id="seconds">00</span>
+          <span class="time-label">Seconds</span>
+        </div>
+      </div>
+
+      <p class="question">Will you celebrate with <strong>SOU</strong>?</p>
+      <p class="proud-line">I'm so proud of you already 💕</p>
+
+      <div class="button-row">
+        <button id="yesBtn" class="btn btn-yes">YES <span>❤️</span></button>
+        <button id="noBtn" class="btn btn-no">NO <span>😂</span></button>
+      </div>
+
+      <p class="hint">psst — the NO button knows you're coming</p>
+    </div>
+  </main>
+
+  <!-- ============ CONGRATULATIONS SCREEN ============ -->
+  <section id="congrats-screen" class="screen congrats-screen" aria-hidden="true">
+    <div class="congrats-content">
+      <p class="grad-cap" id="grad-cap">🎓</p>
+      <p class="raise-hand" id="raise-hand">🙌</p>
+      <h1 class="congrats-title">
+        <span class="line-1">Congratulations, SOU!</span>
+      </h1>
+      <p class="congrats-sub">💖 I'm So Proud of You ❤️</p>
+      <p class="congrats-extra">Every late night, every hard day — it all led to this moment. Go celebrate, you've earned it. 🌟</p>
+      <button id="replayBtn" class="btn btn-replay">Celebrate Again ✨</button>
+    </div>
+  </section>
+
+  <!-- Music toggle -->
+  <button id="musicToggle" class="music-toggle" aria-label="Toggle background music" title="Toggle music">🔈</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
